@@ -1,0 +1,72 @@
+.dashboard h1 { font-size: clamp(2.3rem, 4vw, 4.1rem); margin-bottom: 10px; overflow-wrap: anywhere; }
+.dashboard-grid, .dash-side { display: grid; gap: 22px; align-items: start; }
+.dashboard-grid { grid-template-columns: 1.12fr 1fr; margin-top: 34px; }
+.dash-card {
+  min-width: 0;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: clamp(18px, 2.2vw, 32px);
+}
+.dash-card h2, .calc-link, .dash-row { display: flex; gap: 12px; align-items: center; }
+.dash-card h2 { font: 680 1rem var(--body); text-transform: none; }
+.dash-card h2 svg, .calc-link svg { color: var(--light); }
+.calc-link { font-weight: 600; font-size: .94rem; }
+.calc-link svg:last-child { margin-left: auto; }
+.calc-link:hover { border-color: var(--ember); }
+.dash-row { flex-wrap: wrap; justify-content: space-between; }
+.dash-row:first-child { margin-bottom: 22px; }
+.dashboard .text-link { display: inline-flex; font-size: .87rem; padding: 0; }
+.training h3 { font-size: clamp(2rem, 3.2vw, 3rem); }
+.training select { width: auto; font-size: .86rem; padding: 9px; }
+.dash-card progress {
+  display: block;
+  width: 100%;
+  appearance: none;
+  background: var(--surface2);
+  border: none;
+  height: 8px;
+  border-radius: 8px;
+  overflow: hidden;
+  margin: 16px 0 10px;
+  --fill: var(--ember);
+}
+.dash-card progress::-webkit-progress-bar { background: var(--surface2); }
+.dash-card progress::-webkit-progress-value { background: var(--fill); transition: width .3s; }
+.dash-card progress::-moz-progress-bar { background: var(--fill); }
+.session-list { margin-top: 15px; }
+.session-list label {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  padding-block: 15px;
+  gap: 12px;
+  border-bottom: 1px solid var(--line);
+  font-size: .94rem;
+  cursor: pointer;
+}
+.session-list input { width: 19px; height: 19px; accent-color: var(--ember); cursor: pointer; }
+.session-list input:checked + span { color: var(--muted); text-decoration: line-through; }
+.session-list small { color: var(--light); font-weight: 600; }
+.training .text-link { margin-top: 24px; }
+.dash-water { --blue: #58cdfa; }
+[data-theme="light"] .dash-water { --blue: #00779a; }
+.dash-water progress { --fill: var(--blue); margin-bottom: 0; }
+.dash-water h2 svg { color: var(--blue); }
+.dash-water strong { font: 400 2.25rem var(--display); }
+.dash-water button { padding: 10px 16px; min-height: 40px; }
+.dash-order { display: grid; grid-template-columns: 50px 1fr auto; gap: 14px; align-items: center; font-size: .87rem; }
+.dash-order + .dash-order { margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--line); }
+.dash-order .product-image { width: 100%; border-radius: 8px; }
+.dash-order p { font-size: .76rem; color: var(--muted); }
+.dash-order div:last-child { text-align: right; }
+@media (max-width: 850px) {
+  .dashboard-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 490px) {
+  .dash-card h2 { gap: 6px; font-size: .91rem; }
+  .dash-order { gap: 8px; grid-template-columns: 40px 1fr auto; }
+  .session-list label { font-size: .85rem; gap: 8px; }
+  .dash-water strong { font-size: 1.8rem; }
+  .training select { padding: 7px; font-size: .8rem; }
+}

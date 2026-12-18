@@ -1,0 +1,31 @@
+.routine-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 10px;
+}
+.day-card {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  border-radius: 10px;
+  padding: 18px 12px;
+  color: var(--muted);
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+}
+.day-card b { display: block; text-transform: uppercase; font: 400 1.4rem var(--display); color: var(--text); margin-bottom: 6px; }
+.day-card span { font-size: .83rem; }
+.day-card:hover { border-color: var(--ember); }
+.day-card.active { color: #111; background: var(--ember); border-color: var(--ember); }
+.day-card.active b { color: inherit; }
+.routine-detail { margin-top: 36px; }
+.routine-detail h3 { margin-bottom: 18px; font-size: 1.7rem; }
+@media (max-width: 900px) {
+  .routine-grid { grid-template-columns: repeat(4, 1fr); }
+}
+@media (max-width: 550px) {
+  .routine-grid { grid-template-columns: repeat(3, 1fr); }
+  .day-card { padding: 12px 8px; }
+  .day-card:last-child { grid-column: 1 / -1; flex-direction: row; align-items: center; gap: 12px; }
+  .day-card:last-child b { margin: 0; }
+}

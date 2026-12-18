@@ -1,0 +1,17 @@
+.wishlist-head, .wish-summary { display: flex; flex-wrap: wrap; align-items: center; gap: 15px; }
+.wishlist-head { justify-content: space-between; margin-bottom: 28px; }
+.wishlist-head .section-head { margin-bottom: 0; }
+.wish-summary { margin-bottom: 18px; color: var(--muted); font-size: .9rem; }
+.wish-summary a { color: var(--light); font-weight: 700; }
+.wishlist-empty {
+  text-align: center;
+  padding: 60px 20px;
+  display: grid;
+  place-items: center;
+  gap: 14px;
+  border-radius: 16px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+.wishlist-empty > svg { color: var(--light); }
+.wishlist-empty .btn { margin-top: 8px; }

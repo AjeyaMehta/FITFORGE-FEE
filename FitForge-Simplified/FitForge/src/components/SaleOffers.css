@@ -1,0 +1,69 @@
+.shelf-links, .offer-trigger, .sale-header, .sale-header span, .deal, .sale-actions, .deal-nav {
+  display: flex;
+  align-items: center;
+}
+.shelf-links { gap: 18px; flex-wrap: wrap; }
+.shelf-links .text-link { padding: 0; }
+.offer-trigger {
+  gap: 8px;
+  font-size: .88rem;
+  font-weight: 650;
+  color: var(--light);
+  border: 1px solid #ff672b70;
+  background: #ff6c2810;
+  padding: 10px 14px;
+  border-radius: 7px;
+}
+.offer-trigger:hover { border-color: var(--ember); }
+.sale-panel {
+  position: fixed;
+  z-index: 10;
+  bottom: max(22px, env(safe-area-inset-bottom));
+  right: max(16px, 2vw);
+  width: min(368px, calc(100vw - 32px));
+  max-height: calc(100svh - 44px);
+  overflow: auto;
+  background: radial-gradient(ellipse at 100% 0%, #ff68221a, transparent 58%), var(--surface);
+  color: var(--text);
+  border: 1px solid #ff83394d;
+  border-top: 4px solid var(--ember);
+  border-radius: 16px;
+  box-shadow: 0 18px 58px #0005;
+  padding: 12px 20px 20px;
+  animation: rise .32s ease-out;
+}
+.sale-panel:focus { outline: none; }
+.sale-header, .sale-actions { justify-content: space-between; }
+.sale-header span, .deal > div > span {
+  gap: 7px;
+  color: var(--light);
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  font: 750 .71rem var(--body);
+}
+.sale-header button, .deal-nav button {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: var(--surface2);
+}
+.sale-panel button:hover { border-color: var(--ember); color: var(--light); }
+.sale-panel h2 { font-size: 2.4rem; margin-top: 6px; }
+.sale-panel h2 span { color: var(--light); }
+.deal { gap: 15px; margin-block: 17px; }
+.deal .product-image { width: 88px; flex: none; border-radius: 9px; }
+.deal h3 { font: 650 .95rem/1.3 var(--body); letter-spacing: 0; text-transform: none; margin: 3px 0 6px; }
+.deal-nav { gap: 8px; font-variant-numeric: tabular-nums; font-size: .8rem; }
+.deal-nav button:first-child svg { transform: rotate(180deg); }
+.sale-actions .btn { min-height: 42px; padding: 11px 16px; }
+@media (max-width: 480px) {
+  .sale-panel { padding: 10px 14px 15px; bottom: max(12px, env(safe-area-inset-bottom)); }
+  .sale-panel h2 { font-size: 2rem; }
+  .deal .product-image { width: 75px; }
+  .deal { margin-block: 12px; }
+  .deal-nav { gap: 5px; }
+  .sale-actions .btn { font-size: .82rem; padding-inline: 12px; }
+}

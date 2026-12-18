@@ -1,0 +1,30 @@
+.toast {
+  position: fixed;
+  z-index: 12;
+  right: max(16px, 3vw);
+  bottom: max(20px, env(safe-area-inset-bottom));
+  max-width: calc(100vw - 32px);
+  display: flex;
+  align-items: center;
+  background: #202124;
+  border: 1px solid #49494b;
+  border-left: 3px solid var(--ember);
+  border-radius: 12px;
+  box-shadow: 0 12px 40px #0008;
+  font-size: .9rem;
+  padding: 13px 10px 13px 16px;
+  gap: 12px;
+  animation: rise .22s ease-out;
+}
+.toast p { color: #ccc; font-size: .8rem; overflow-wrap: anywhere; }
+.toast a { color: var(--light); white-space: nowrap; font-weight: 650; font-size: .8rem; }
+.toast-check, .toast button {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+.toast-check { background: var(--ember); color: #141414; }
+.toast button:hover { background: #444; }

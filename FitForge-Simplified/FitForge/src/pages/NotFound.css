@@ -1,0 +1,10 @@
+.not-found {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.not-found h1 {
+  font-size: 3rem;
+}

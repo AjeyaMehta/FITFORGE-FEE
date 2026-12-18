@@ -1,0 +1,19 @@
+.auth-page {
+  display: grid;
+  align-items: center;
+  background: linear-gradient(90deg, #0b0c0f 22%, #0b0c0f44), url('/training.webp') center 24% / cover;
+}
+.auth-card {
+  width: min(100%, 455px);
+  background: #18191cf5;
+  border: 1px solid #393a3e;
+  box-shadow: 0 14px 60px #0005;
+  border-radius: 16px;
+  padding: clamp(20px, 3vw, 38px);
+}
+.auth-card .section-head { margin-bottom: 24px; }
+.auth-card .section-head h2 { font-size: 2.65rem; }
+.auth-error { color: #ffa67b; font-size: .9rem; }
+.auth-switch { margin-top: 20px; font-size: .9rem; color: var(--muted); }
+.auth-switch a { color: var(--light); font-weight: 650; }
+.auth-switch a:hover { text-decoration: underline; }
